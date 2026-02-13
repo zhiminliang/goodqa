@@ -1,0 +1,5 @@
+{
+  "name": "AI Criteria Scorer",
+  "description": "A smart scoring system that uses Gemini to transform any article or list of criteria into a personalized assessment dashboard with radar chart visualizations.",
+  "requestFramePermissions": []
+}
